@@ -1,0 +1,98 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="uoB7__uPkMr8fp1RnnTO">
+    <mxGraphModel dx="1030" dy="527" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="pOyB0rWQluoofBZ5CCWd-1" parent="1" style="whiteSpace=wrap;strokeWidth=2;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="פרויקט ניהול משולב - GCP Management" vertex="1">
+          <mxGeometry height="850" width="569" x="20" y="148" as="geometry" />
+        </mxCell>
+        <mxCell id="pOyB0rWQluoofBZ5CCWd-2" parent="1" style="whiteSpace=wrap;strokeWidth=2;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="ריצה בתוך ה-Cloud Function" vertex="1">
+          <mxGeometry height="516" width="529" x="40" y="301" as="geometry" />
+        </mxCell>
+        <mxCell id="pOyB0rWQluoofBZ5CCWd-3" parent="1" style="whiteSpace=wrap;strokeWidth=2;fillColor=#f9f;strokeColor=#333;fontColor=light-dark(#333333,#cccccc);" value="Cloud Scheduler / Trigger" vertex="1">
+          <mxGeometry height="54" width="243" x="165" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="pOyB0rWQluoofBZ5CCWd-4" parent="1" style="rounded=1;arcSize=20;strokeWidth=2;fillColor=#bbf;strokeColor=#333;fontColor=light-dark(#333333,#cccccc);" value="Cloud Workflows" vertex="1">
+          <mxGeometry height="54" width="149" x="212" y="173" as="geometry" />
+        </mxCell>
+        <mxCell id="pOyB0rWQluoofBZ5CCWd-5" parent="1" style="whiteSpace=wrap;strokeWidth=2;fillColor=#bfb;strokeColor=#333;fontColor=light-dark(#333333,#cccccc);" value="Cloud Function Gen 2" vertex="1">
+          <mxGeometry height="54" width="214" x="179" y="326" as="geometry" />
+        </mxCell>
+        <mxCell id="pOyB0rWQluoofBZ5CCWd-6" parent="1" style="shape=cylinder3;boundedLbl=1;backgroundOutline=1;size=10;strokeWidth=2;whiteSpace=wrap;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="Cloud Asset Inventory" vertex="1">
+          <mxGeometry height="82" width="169" x="352" y="454" as="geometry" />
+        </mxCell>
+        <mxCell id="pOyB0rWQluoofBZ5CCWd-7" parent="1" style="whiteSpace=wrap;strokeWidth=2;fillColor=#fbb;strokeColor=#333;fontColor=light-dark(#333333,#cccccc);" value="Secret Manager" vertex="1">
+          <mxGeometry height="54" width="170" x="91" y="468" as="geometry" />
+        </mxCell>
+        <mxCell id="pOyB0rWQluoofBZ5CCWd-8" parent="1" style="whiteSpace=wrap;strokeWidth=2;fillColor=light-dark(#eeeeee,#1f2020);strokeColor=light-dark(#999999,#cccccc);fontColor=light-dark(#333333,#cccccc);" value="Cryptography - Fernet" vertex="1">
+          <mxGeometry height="54" width="218" x="177" y="738" as="geometry" />
+        </mxCell>
+        <mxCell id="pOyB0rWQluoofBZ5CCWd-9" parent="1" style="whiteSpace=wrap;strokeWidth=2;fillColor=#dfd;strokeColor=#333;fontColor=light-dark(#333333,#cccccc);" value="Google GenAI SDK" vertex="1">
+          <mxGeometry height="54" width="188" x="274" y="610" as="geometry" />
+        </mxCell>
+        <mxCell id="pOyB0rWQluoofBZ5CCWd-10" parent="1" style="shape=cylinder3;boundedLbl=1;backgroundOutline=1;size=10;strokeWidth=2;whiteSpace=wrap;fillColor=#fdd;strokeColor=#333;fontColor=light-dark(#333333,#cccccc);" value="Cloud Storage Bucket" vertex="1">
+          <mxGeometry height="82" width="168" x="202" y="891" as="geometry" />
+        </mxCell>
+        <mxCell id="pOyB0rWQluoofBZ5CCWd-11" edge="1" parent="1" source="pOyB0rWQluoofBZ5CCWd-3" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=1;entryX=0.5;entryY=0;rounded=0;" target="pOyB0rWQluoofBZ5CCWd-4" value="1. הפעלה">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pOyB0rWQluoofBZ5CCWd-12" edge="1" parent="1" source="pOyB0rWQluoofBZ5CCWd-4" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=1;entryX=0.5;entryY=0;rounded=0;" target="pOyB0rWQluoofBZ5CCWd-5" value="2. קריאה מאובטחת עם OIDC">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pOyB0rWQluoofBZ5CCWd-13" edge="1" parent="1" source="pOyB0rWQluoofBZ5CCWd-5" style="curved=1;startArrow=none;endArrow=block;exitX=0.8;exitY=1;entryX=0.5;entryY=0;rounded=0;" target="pOyB0rWQluoofBZ5CCWd-6" value="3. סריקת משאבים אסינכרונית">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="437" y="417" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pOyB0rWQluoofBZ5CCWd-14" edge="1" parent="1" source="pOyB0rWQluoofBZ5CCWd-5" style="curved=1;startArrow=none;endArrow=block;exitX=0.28;exitY=1;entryX=0.5;entryY=0;rounded=0;" target="pOyB0rWQluoofBZ5CCWd-7" value="4. שליפת מפתחות מאובטחת">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="176" y="417" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pOyB0rWQluoofBZ5CCWd-15" edge="1" parent="1" source="pOyB0rWQluoofBZ5CCWd-7" style="curved=1;dashed=1;dashPattern=2 3;startArrow=none;endArrow=block;exitX=0.43;exitY=1;entryX=0.22;entryY=0;rounded=0;" target="pOyB0rWQluoofBZ5CCWd-8" value="מפתח AES">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="139" y="573" />
+              <mxPoint x="139" y="701" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pOyB0rWQluoofBZ5CCWd-16" edge="1" parent="1" source="pOyB0rWQluoofBZ5CCWd-7" style="curved=1;dashed=1;dashPattern=2 3;startArrow=none;endArrow=block;exitX=0.67;exitY=1;entryX=0.25;entryY=0;rounded=0;" target="pOyB0rWQluoofBZ5CCWd-9" value="Gemini API Key">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="258" y="573" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pOyB0rWQluoofBZ5CCWd-17" edge="1" parent="1" source="pOyB0rWQluoofBZ5CCWd-6" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=1;entryX=0.65;entryY=0;rounded=0;" target="pOyB0rWQluoofBZ5CCWd-9" value="נתונים גולמיים JSON">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="437" y="573" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pOyB0rWQluoofBZ5CCWd-18" edge="1" parent="1" source="pOyB0rWQluoofBZ5CCWd-9" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=1;entryX=0.66;entryY=0;rounded=0;" target="pOyB0rWQluoofBZ5CCWd-8" value="5. ניתוח ותובנות בעברית">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="368" y="701" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="pOyB0rWQluoofBZ5CCWd-19" edge="1" parent="1" source="pOyB0rWQluoofBZ5CCWd-8" style="curved=1;startArrow=none;endArrow=block;exitX=0.5;exitY=1;entryX=0.5;entryY=0;rounded=0;" target="pOyB0rWQluoofBZ5CCWd-10" value="6. כתיבת קובץ מוצפן .enc">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
